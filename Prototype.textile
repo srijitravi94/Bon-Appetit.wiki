@@ -1,0 +1,15 @@
+<h1><a href="https://bon-appetite.herokuapp.com/#/register">REGISTRATION</a></h1>User can register by providing username, first name, last name and password. User will be provided with a unique userID with which he can navigate and review restaurants.
+
+<h1><a href="https://bon-appetite.herokuapp.com/#/login">LOGIN</a></h1>
+With the username and password from the registration process, the user can login to access the profile.
+
+<h1>FEATURES</h1>
+    <ul>
+        <li>Create users
+        <li>Update credentials
+        <li>Delete profile
+        <li>Navigate to restaurants
+     </ul>
+
+ 
+
