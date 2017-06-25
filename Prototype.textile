@@ -9,7 +9,7 @@ With the username and password from the registration process, the user can login
        <li>In return a user can be followed by as many users as possible. This way the user to user relationship is achieved
        <li>A user can navigate to a restaurant and can like, mark visited and comment on a restaurant.
        <li>A connoisseur review is highlighted and has to acquire special permissions from the admin in order to be approved
-       <li>The user to domain relationship can be achieved only if the user is registered and logged in      
+       <li>The user to domain and user to user relationship can be achieved only if the user is registered and logged in      
      </ul>
 
  
