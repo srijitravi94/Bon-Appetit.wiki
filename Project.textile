@@ -1,6 +1,6 @@
 <h2>PROJECT DESCRIPTION</h2>
 
-In a world of new restaurants popping up everyday, everyone in this world wants the best. Restaurants today is a huge business. Less emphasis is given for the quality of the food and their reviews. To counteract this, we need a website that not just rates a restaurant based on quality and experience but majorly on food. Amidst all the websites that help in finding the right restaurants, <a href="http://ravishankar-srijit-webdev.herokuapp.com/project">_**Bon Appètit**_</a> takes this to a more efficient level of searching by helping the user not just find a good restaurant, but also interact with fellow searchers and identify how each restaurant is rated by the renowned food critics and chef as this is the right way to judge food.
+In a world of new restaurants popping up everyday, everyone in this world wants the best. Restaurants today is a huge business. Less emphasis is given for the quality of the food and their reviews. To counteract this, we need a website that not just rates a restaurant based on quality and experience but majorly on food. Amidst all the websites that help in finding the right restaurants, <a href="https://bon-appetite.herokuapp.com/#/">_**Bon Appètit**_</a> takes this to a more efficient level of searching by helping the user not just find a good restaurant, but also interact with fellow searchers and identify how each restaurant is rated by the renowned food critics and chef as this is the right way to judge food.
 
 <h2>DOMAINS</h2>
      <ul>
