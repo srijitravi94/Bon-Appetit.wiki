@@ -8,6 +8,6 @@
         Click on any of the collections to view the list of restaurants under the collections in a particular city. Also you can search for a restaurant in the selected city. For example : Boston Grill, Domino's etc...<br><br>
      <li><a href="https://bon-appetite.herokuapp.com/#/Boston/289/restaurants/search/boston%20grill">Search Results for restaurants</a>
          Displays a list of restaurants according to the search text with a brief overview of where it is located.<br><br>
-     <li><a href="https://bon-appetite.herokuapp.com/#/Boston/289/restaurant/18292809">Restaurant Details</a>
+     <li><a href="https://bon-appetite.herokuapp.com/#/Boston/289/restaurant/16794416">Restaurant Details</a>
          Displays the restaurant details, where it is located, user ratings, menu, price for two, famous cuisines etc...<br><br>    
 </ul>
